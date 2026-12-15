@@ -1,0 +1,15 @@
+# docx-generator 转换脚本依赖（自 html-generator 分叉，依赖清单与上游一致）
+# 安装: pip install -r requirements.txt
+# (Playwright Chromium 内核由 convert.ps1 首次运行时自动下载，约 100MB)
+# cssutils 为可选增强（预解析 <style> 块），未安装时自动跳过，不强制
+# pywin32 仅 Windows COM 链需要（postprocess_docx --update-com / check_word），
+#           由 convert.ps1 在 Windows 上自动补装，不进本清单
+# pymupdf 必装：Word 审计三连跑第 2/3 步（check_word --render-pdf 渲染测量
+#           + check_pdf --max-tail-blank 空白页/留白验收）
+# playwright 必装：docx 图表卡截图（chart_unknown 三层降级第 1 层）
+
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+lxml==5.2.2
+playwright==1.45.0
+pymupdf

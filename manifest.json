@@ -1,0 +1,618 @@
+{
+  "schema": "skillshelf/1",
+  "format": "Anthropic Agent Skills (SKILL.md + YAML frontmatter)",
+  "skill_count": 51,
+  "file_count": 887,
+  "size_mb": 9.57,
+  "skills": [
+    {
+      "name": "agent-browser",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 1,
+      "size_kb": 3.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "aigc-mark-cleanup",
+      "name_cn": "AIGC标识清理",
+      "description_cn": "清理本地文件中的AI生成内容标识（去AIGC标识、去AI标识）：正文水印文字、隐藏行元数据与文档属性元数据，支持docx/xlsx/pptx/pdf/txt/md，含检测、备份、清理、验证全流程与平台水印注入机制说明。",
+      "license": "",
+      "files": 2,
+      "size_kb": 13.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "canvas-design",
+      "name_cn": "创意海报设计",
+      "description_cn": "设计哲学驱动 + AI生图的高品质海报创作工具。先构思美学理念，再精准转化为AI提示词生成专业级视觉作品，支持降级到本地绘制。",
+      "license": "Complete terms in LICENSE.txt",
+      "files": 30,
+      "size_kb": 100.8,
+      "omitted_binaries": [
+        "canvas-fonts/CrimsonPro-Bold.ttf",
+        "canvas-fonts/CrimsonPro-Italic.ttf",
+        "canvas-fonts/CrimsonPro-Regular.ttf",
+        "canvas-fonts/EricaOne-Regular.ttf",
+        "canvas-fonts/Gloock-Regular.ttf",
+        "canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "canvas-fonts/InstrumentSans-Bold.ttf",
+        "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "canvas-fonts/InstrumentSans-Italic.ttf",
+        "canvas-fonts/InstrumentSans-Regular.ttf",
+        "canvas-fonts/InstrumentSerif-Italic.ttf",
+        "canvas-fonts/InstrumentSerif-Regular.ttf",
+        "canvas-fonts/JetBrainsMono-Bold.ttf",
+        "canvas-fonts/JetBrainsMono-Regular.ttf",
+        "canvas-fonts/Lora-Bold.ttf",
+        "canvas-fonts/Lora-BoldItalic.ttf",
+        "canvas-fonts/Lora-Italic.ttf",
+        "canvas-fonts/Lora-Regular.ttf",
+        "canvas-fonts/MiSans-Bold.ttf",
+        "canvas-fonts/MiSans-Regular.ttf",
+        "canvas-fonts/PixelifySans-Medium.ttf",
+        "canvas-fonts/Tektur-Medium.ttf",
+        "canvas-fonts/Tektur-Regular.ttf",
+        "canvas-fonts/WorkSans-Bold.ttf",
+        "canvas-fonts/WorkSans-BoldItalic.ttf",
+        "canvas-fonts/WorkSans-Italic.ttf",
+        "canvas-fonts/WorkSans-Regular.ttf",
+        "canvas-fonts/YoungSerif-Regular.ttf"
+      ]
+    },
+    {
+      "name": "career-contest-materials",
+      "name_cn": "职规赛材料优化",
+      "description_cn": "优化职规赛生涯发展报告、展示PPT与主题陈述演讲稿：评分导向结构打法、逐页QA排雷、字数口径控制与交付形态确认。",
+      "license": "",
+      "files": 3,
+      "size_kb": 19.9,
+      "omitted_binaries": []
+    },
+    {
+      "name": "contract-review",
+      "name_cn": "合同审核",
+      "description_cn": "智能审查合同文件，自动标注关键条款并添加批注，从基础、商业、法律三个层面生成审查清单，输出合同摘要、专业意见和可视化流程图，帮助快速识别合同风险点。",
+      "license": "",
+      "files": 27,
+      "size_kb": 166.4,
+      "omitted_binaries": []
+    },
+    {
+      "name": "deep-research",
+      "name_cn": "深度调研",
+      "description_cn": "能围绕用户指定主题自动开展深度调研，跨来源收集并分析信息，并输出结构化研究结果",
+      "license": "MIT",
+      "files": 1,
+      "size_kb": 2.8,
+      "omitted_binaries": []
+    },
+    {
+      "name": "design-mobile-apps",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 7,
+      "size_kb": 58.3,
+      "omitted_binaries": []
+    },
+    {
+      "name": "diagram-drawing",
+      "name_cn": "图表绘制",
+      "description_cn": "通过自然语言即可生成各类专业图表与结构化图示。例如流程图、思维导图等",
+      "license": "",
+      "files": 8,
+      "size_kb": 64.0,
+      "omitted_binaries": [
+        "icon/avatar.png"
+      ]
+    },
+    {
+      "name": "doc-coauthoring",
+      "name_cn": "文档辅写",
+      "description_cn": "帮你高效完成各类文档写作、优化与结构化整理。",
+      "license": "",
+      "files": 3,
+      "size_kb": 23.0,
+      "omitted_binaries": [
+        "icon/avatar.png"
+      ]
+    },
+    {
+      "name": "docx",
+      "name_cn": "Word文档助手",
+      "description_cn": "支持创建、读取、编辑和整理 Word 文档，可用于报告、备忘录、信函、模板等正式文件的生成与排版，也能处理目录、标题、页码、表格、图片、批注和修订记录，适合把零散内容整理成规范、可交付的 .docx 文档。",
+      "license": "Proprietary. LICENSE.txt has complete terms",
+      "files": 71,
+      "size_kb": 1296.1,
+      "omitted_binaries": [
+        "icon/avatar.png",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "ooxml/schemas/mce/mc.xsd",
+        "ooxml/schemas/microsoft/wml-2010.xsd",
+        "ooxml/schemas/microsoft/wml-2012.xsd",
+        "ooxml/schemas/microsoft/wml-2018.xsd",
+        "ooxml/schemas/microsoft/wml-cex-2018.xsd",
+        "ooxml/schemas/microsoft/wml-cid-2016.xsd",
+        "ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "ooxml/schemas/microsoft/wml-symex-2015.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd"
+      ]
+    },
+    {
+      "name": "docx-deep-clean",
+      "name_cn": "文档深度清理",
+      "description_cn": "去除docx中的AIGC标识水印，校验主体名称一致性与字体统一性，适用于奖项及软著和专利申报等正式文档提交前处理。",
+      "license": "",
+      "files": 3,
+      "size_kb": 28.8,
+      "omitted_binaries": [
+        "icon/avatar.png"
+      ]
+    },
+    {
+      "name": "domain-modeling",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 4,
+      "size_kb": 8.8,
+      "omitted_binaries": []
+    },
+    {
+      "name": "expert-incubator",
+      "name_cn": "专家孵化器",
+      "description_cn": "创建、资料转化和修改单角色专家包：初始化、填充、技能复制、头像处理、校验、安全审查与发布注册。",
+      "license": "",
+      "files": 16,
+      "size_kb": 115.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "find-skills",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 1,
+      "size_kb": 5.3,
+      "omitted_binaries": []
+    },
+    {
+      "name": "find-skills-teleagent",
+      "name_cn": "技能搜索与安装",
+      "description_cn": "仅支持 TeleAgent 3.0.0 版本；低版本用户请勿从技能广场手动安装。用户要求搜索、安装技能时使用，如“帮我安装个写营销方案的技能”。先查已安装技能，未命中再搜技能广场；广场未收录或用户给出 skills.sh/GitHub 技能链接时走第三方本地导入。",
+      "license": "",
+      "files": 2,
+      "size_kb": 15.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "frontend-design",
+      "name_cn": "前端视觉设计",
+      "description_cn": "UI 视觉设计指导，帮助确定美学方向、排版字体，做出有辨识度、不落俗套的设计。",
+      "license": "Complete terms in LICENSE.txt",
+      "files": 2,
+      "size_kb": 28.8,
+      "omitted_binaries": []
+    },
+    {
+      "name": "github-web-automation",
+      "name_cn": "GitHub网页自动化操作",
+      "description_cn": "为只用网页操作 GitHub 的用户通过浏览器自动化建仓、分批上传、提交与验证，覆盖网页上传目录拍平坑、按目录分批上传法、文件访问授权暂存法与私有仓库 DOM 核验；并覆盖 fine-grained PAT 创建与剪贴板安全转存、REST API 免 git 提交。",
+      "license": "",
+      "files": 2,
+      "size_kb": 12.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "grill-me",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 2,
+      "size_kb": 0.3,
+      "omitted_binaries": []
+    },
+    {
+      "name": "grill-with-docs",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 2,
+      "size_kb": 0.4,
+      "omitted_binaries": []
+    },
+    {
+      "name": "grilling",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 2,
+      "size_kb": 2.0,
+      "omitted_binaries": []
+    },
+    {
+      "name": "html-generator",
+      "name_cn": "html-生成器",
+      "description_cn": "专业 HTML 文档生成工具，可快速生成报告、方案、攻略、周报、数据简报、方案对比、长页面等内容的HTML页面，并支持一键转换为 Word、PDF、Markdown 格式。",
+      "license": "",
+      "files": 31,
+      "size_kb": 623.3,
+      "omitted_binaries": []
+    },
+    {
+      "name": "hyperframes",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 125,
+      "size_kb": 1083.6,
+      "omitted_binaries": [
+        "assets/frame-presets/code-editorial/fonts/EBGaramond-400.woff2",
+        "assets/frame-presets/code-editorial/fonts/EBGaramond-700.woff2",
+        "assets/frame-presets/code-editorial/fonts/Inter-400.woff2",
+        "assets/frame-presets/code-editorial/fonts/Inter-700.woff2",
+        "assets/frame-presets/code-editorial/fonts/JetBrainsMono-400.woff2",
+        "assets/frame-presets/code-editorial/fonts/JetBrainsMono-700.woff2"
+      ]
+    },
+    {
+      "name": "hyperframes-cli",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 14,
+      "size_kb": 134.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "hyperframes-registry",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 13,
+      "size_kb": 83.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "infographic",
+      "name_cn": "信息图生成助手",
+      "description_cn": "基于 21 种布局和 22 种视觉风格，生成专业信息图：先分析内容结构和受众，再推荐布局和风格组合，确认后生成图片。适用于信息图、流程说明、对比图、导购图和高密度信息大图等场景。",
+      "license": "",
+      "files": 50,
+      "size_kb": 88.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "local-tool-builder",
+      "name_cn": "本地批量工具交付",
+      "description_cn": "为用户编写并交付本机运行的批量处理工具：Python命令行脚本加双击bat启动器，涵盖dry-run、自动备份、bat换行与编码陷阱、控制台编码、依赖策略与测试交付方法。",
+      "license": "",
+      "files": 2,
+      "size_kb": 7.7,
+      "omitted_binaries": []
+    },
+    {
+      "name": "mcp-builder",
+      "name_cn": "MCP构建器",
+      "description_cn": "创建适用于 TeleAgent 的 MCP 服务器，支持 stdio 和 StreamableHTTP 传输方式，通过工具设置界面完成注册。适用于 Python 或 Node/TypeScript 开发。",
+      "license": "完整条款见 LICENSE.txt",
+      "files": 11,
+      "size_kb": 128.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "media-use",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "",
+      "files": 121,
+      "size_kb": 901.5,
+      "omitted_binaries": [
+        "audio/assets/sfx/chime.mp3",
+        "audio/assets/sfx/click-soft.mp3",
+        "audio/assets/sfx/click.mp3",
+        "audio/assets/sfx/error.mp3",
+        "audio/assets/sfx/glitch-1.mp3",
+        "audio/assets/sfx/glitch-2.mp3",
+        "audio/assets/sfx/glitch-3.mp3",
+        "audio/assets/sfx/impact-bass-1.mp3",
+        "audio/assets/sfx/impact-bass-2.mp3",
+        "audio/assets/sfx/key-press.mp3",
+        "audio/assets/sfx/notification.mp3",
+        "audio/assets/sfx/ping.mp3",
+        "audio/assets/sfx/pop.mp3",
+        "audio/assets/sfx/riser.mp3",
+        "audio/assets/sfx/sparkle.mp3",
+        "audio/assets/sfx/typing.mp3",
+        "audio/assets/sfx/whoosh-cinematic.mp3",
+        "audio/assets/sfx/whoosh-short.mp3",
+        "audio/assets/sfx/whoosh.mp3"
+      ]
+    },
+    {
+      "name": "memory-manager",
+      "name_cn": "记忆管理",
+      "description_cn": "能帮助用户保存与查询偏好、身份信息及日志，支持按关键词或文件名检索。",
+      "license": "",
+      "files": 1,
+      "size_kb": 5.4,
+      "omitted_binaries": []
+    },
+    {
+      "name": "news-aggregator-skill",
+      "name_cn": "AI新闻周报",
+      "description_cn": "自动追踪科技、创投、金融领域的热点资讯，整合Hacker News、36氪、华尔街见闻等8大专业平台，智能提炼要点并生成每日/每周简报，一键获取来源、摘要、深度解读。",
+      "license": "",
+      "files": 6,
+      "size_kb": 23.9,
+      "omitted_binaries": []
+    },
+    {
+      "name": "onboarding",
+      "name_cn": "使用习惯",
+      "description_cn": "能在新用户首次使用时通过对话收集称呼、沟通风格、使用场景与昵称并存储，后续按此偏好处理任务。",
+      "license": "",
+      "files": 1,
+      "size_kb": 5.9,
+      "omitted_binaries": []
+    },
+    {
+      "name": "paddleocr-doc-parsing",
+      "name_cn": "复杂文档解析",
+      "description_cn": "面向复杂文档的结构化解析工具，精准识别表格、数学公式、图表、多栏内容和版面层级，输出结构清晰的 Markdown 与 JSON 文件，适用于报告解析、资料数字化、内容抽取与结构化归档。",
+      "license": "",
+      "files": 13,
+      "size_kb": 82.1,
+      "omitted_binaries": []
+    },
+    {
+      "name": "pdf",
+      "name_cn": "PDF助手",
+      "description_cn": "支持读取、编辑和处理PDF文件，可用于提取文字和表格、合并与拆分页面、旋转与加水印、生成新PDF、填写表单以及对扫描件进行 OCR 识别，适合日常文档整理与内容提取。",
+      "license": "Proprietary + MIT (PDF skill components)",
+      "files": 60,
+      "size_kb": 851.0,
+      "omitted_binaries": []
+    },
+    {
+      "name": "personal-ai-profile",
+      "name_cn": "个人AI档案仓库",
+      "description_cn": "搭建与维护个人AI档案私有仓库：记忆盘点三栏法、缺口提问、结构化档案生成、可执行偏好规则、多设备多AI接入协议（唤醒/回写/体检提示词）、追加式演进与隐私红线。",
+      "license": "",
+      "files": 2,
+      "size_kb": 18.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "pptx",
+      "name_cn": "PPT助手",
+      "description_cn": "支持创建、编辑、读取和整理 PPT 演示文稿，可用于汇报、提案、课件、路演等场景，也能处理模板、版式、备注、批注及页面内容调整，方便快速生成结构清晰、视觉统一的 .pptx 文件。",
+      "license": "",
+      "files": 81,
+      "size_kb": 1369.9,
+      "omitted_binaries": [
+        "svg-templates.zip",
+        "icon/avatar.png",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "ooxml/schemas/mce/mc.xsd",
+        "ooxml/schemas/microsoft/wml-2010.xsd",
+        "ooxml/schemas/microsoft/wml-2012.xsd",
+        "ooxml/schemas/microsoft/wml-2018.xsd",
+        "ooxml/schemas/microsoft/wml-cex-2018.xsd",
+        "ooxml/schemas/microsoft/wml-cid-2016.xsd",
+        "ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "ooxml/schemas/microsoft/wml-symex-2015.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd"
+      ]
+    },
+    {
+      "name": "print",
+      "name_cn": "智能打印",
+      "description_cn": "面向日常办公打印场景，支持常见文档一键打印，并智能推荐打印机、份数、单双面打印及纸张参数。",
+      "license": "Proprietary. LICENSE.txt has complete terms",
+      "files": 10,
+      "size_kb": 60.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "reddit-automation",
+      "name_cn": "",
+      "description_cn": "",
+      "license": "MIT",
+      "files": 1,
+      "size_kb": 8.4,
+      "omitted_binaries": []
+    },
+    {
+      "name": "scheduler",
+      "name_cn": "定时任务",
+      "description_cn": "支持通过自然语言管理定时任务，支持创建、查看、修改与删除",
+      "license": "",
+      "files": 6,
+      "size_kb": 38.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "session-action",
+      "name_cn": "跨会话操作",
+      "description_cn": "查看其他会话的运行与等待状态，并在明确确认后回答待处理问题、批准或拒绝权限请求，帮助阻塞中的任务继续执行。",
+      "license": "",
+      "files": 1,
+      "size_kb": 5.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "skill-creator",
+      "name_cn": "技能孵化器",
+      "description_cn": "手把手引导用户从零创建或迭代 AI 技能，精准应对各类场景。只需描述需求，它将引导你完成技能的创作或优化。",
+      "license": "Complete terms in LICENSE.txt",
+      "files": 8,
+      "size_kb": 59.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "skill-evolution-confirm",
+      "name_cn": "Skill自进化确认器",
+      "description_cn": "用于确认 TeleAgent 自进化流程生成的 Skill 待更新内容，并按回退凭证恢复已接受的变更。本技能须配合自进化流程使用，不可独立调用。",
+      "license": "",
+      "files": 4,
+      "size_kb": 23.9,
+      "omitted_binaries": []
+    },
+    {
+      "name": "skill-merger",
+      "name_cn": "技能智能合并助手",
+      "description_cn": "当同一个技能在技能广场和本地技能都有更新时，智能合并双方的改动。",
+      "license": "",
+      "files": 9,
+      "size_kb": 94.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "speech-contest-materials",
+      "name_cn": "演讲比赛材料优化",
+      "description_cn": "优化校园演讲赛演讲稿与配套PPT：通知硬约束提取、字数-时长预算润色、双人配平与逐页QA排雷、待核实清单交付，可按意见直接生成修改版演讲PPT。",
+      "license": "",
+      "files": 3,
+      "size_kb": 14.9,
+      "omitted_binaries": []
+    },
+    {
+      "name": "teleagent-assistant",
+      "name_cn": "TeleAgent使用助手",
+      "description_cn": "提供 TeleAgent 新用户引导、使用答疑、功能规划查询与安全排障。",
+      "license": "",
+      "files": 49,
+      "size_kb": 835.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "teleagent-daily-points",
+      "name_cn": "TeleAgent积分自动领取",
+      "description_cn": "说一句“帮我领积分”，即可每天自动领取每日积分。每日自动签到领取 TeleAgent 积分福利社 100 积分。API 直连（非 UI 自动化）、无人值守全自愈、不保存任何登录信息。支持 Mac/Windows/Linux 跨平台、自动启动 TeleAgent、签到日历、漏签提醒、额外奖励检测、Windows 开机定时任务、签到后预览旧会话。",
+      "license": "",
+      "files": 2,
+      "size_kb": 88.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "teleagent-migration",
+      "name_cn": "TeleAgent设备迁移技能",
+      "description_cn": "换电脑/重装系统时把 TeleAgent 账号数据（会话、配置、技能、专家包、记忆、定时任务、IM、工作空间）打包导出，并到新设备同账号导入恢复。",
+      "license": "",
+      "files": 27,
+      "size_kb": 718.6,
+      "omitted_binaries": []
+    },
+    {
+      "name": "teleagent-self-repair",
+      "name_cn": "TeleAgent自检修技能",
+      "description_cn": "专用于TeleAgent的自检修复，当用户报告体检或异常（崩溃、报错、卡顿、磁盘/MCP/配置问题）时，执行信息收集→日志检查→根因定位→用户确认修复。对已知故障（清理缓存、修正配置、释放空间）自动处理并反馈。",
+      "license": "",
+      "files": 30,
+      "size_kb": 391.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "web-ai-recognition",
+      "name_cn": "网页AI识别通道",
+      "description_cn": "通过浏览器自动化调用免费网页版AI识别图片与文档并提取结果：千问为主通道，DeepSeek为备选（识别不佳或用户点名时切换），涵盖成本与隐私路由、通道选择、页面操作、登录持久化、实测陷阱与零成本验证。",
+      "license": "",
+      "files": 3,
+      "size_kb": 15.2,
+      "omitted_binaries": []
+    },
+    {
+      "name": "web-artifacts-builder",
+      "name_cn": "创建网页小应用",
+      "description_cn": "快速创建网页小工具，如数据看板、计算器、表单等，支持复杂交互，一键生成即可使用。",
+      "license": "Complete terms in LICENSE.txt",
+      "files": 4,
+      "size_kb": 25.4,
+      "omitted_binaries": [
+        "scripts/shadcn-components.tar.gz"
+      ]
+    },
+    {
+      "name": "xlsx",
+      "name_cn": "Excel表格助手",
+      "description_cn": "支持创建、编辑和整理Excel、CSV 等表格文件，可用于数据录入、公式计算、格式调整、图表制作和数据清洗，适合把零散数据整理成规范、可直接使用的电子表格。",
+      "license": "Proprietary. LICENSE.txt has complete terms",
+      "files": 8,
+      "size_kb": 45.5,
+      "omitted_binaries": []
+    },
+    {
+      "name": "xuegong-leave-approval",
+      "name_cn": "智慧学工周末请假自动审批",
+      "description_cn": "打开学工系统统一门户，扫码登录后进入智慧学工，自动审批\"周末回家\"类型的请假流程。",
+      "license": "",
+      "files": 2,
+      "size_kb": 4.2,
+      "omitted_binaries": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_doc": "estimate_pages.py 校准文件：content_px 为 Word 版心宽高（twips→px@96dpi），由目标 docx 的 sectPr 实测；k 为块高换算全局系数（Chromium 渲染高 → Word 等效高的度量残差，含表头跨页重复等系统性偏差），由 --record 实测页数回填自拟合；history 记录每次 (估,实) 对",
+  "page": {
+    "w_twips": 11906,
+    "h_twips": 16838,
+    "margin_lr_twips": 1020,
+    "margin_tb_twips": 850
+  },
+  "content_px": {
+    "w": 657.7,
+    "h": 1009.2
+  },
+  "k": 0.875,
+  "history": [
+    {
+      "date": "2026-11-09",
+      "html": "2026年度集团AI业务经营分析报告.html",
+      "est_before": 10,
+      "actual": 9,
+      "k_before": 1.0,
+      "k_after": 0.875,
+      "body_before": 8,
+      "body_after": 7
+    }
+  ]
+}
