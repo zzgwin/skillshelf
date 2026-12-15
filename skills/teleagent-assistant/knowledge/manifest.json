@@ -1,0 +1,16 @@
+{
+  "skill": "teleagent-assistant",
+  "display_name": "TeleAgent使用助手",
+  "snapshot_date": "2026-10-28",
+  "minimum_supported_product_version": "2.1.0",
+  "release_state": "release_ready",
+  "counts": {
+    "faq": 433,
+    "faq_topics": 34,
+    "planned_features": 3,
+    "symptom_index": 68,
+    "verified_self_repair_cases": 0,
+    "official_self_repair_modules": 8,
+    "official_self_repair_scripts": 26
+  }
+}
