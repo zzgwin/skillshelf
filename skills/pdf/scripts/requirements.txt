@@ -1,0 +1,10 @@
+# pdf-generator 转换脚本依赖
+# 安装: pip install -r requirements.txt
+# (Playwright Chromium 内核由 convert.ps1 / convert.sh 首次运行时自动下载，约 100MB)
+# pymupdf 为 PDF 链必装：check_pdf 产物验收（留白/空白页）、postprocess_pdf
+#           页码盖印、html2pdf 尾页空白页检测（缺失时 check_pdf 直接 exit 1）
+
+beautifulsoup4==4.12.3
+lxml==5.2.2
+playwright==1.45.0
+pymupdf
