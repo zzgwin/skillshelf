@@ -1,0 +1,23 @@
+REM Template: double-click launcher for a local Python CLI tool (Windows).
+REM Steps:
+REM   1. Copy this file next to the main .py script and rename it (e.g. my_tool.bat).
+REM   2. Replace MAIN_SCRIPT.py below with the real script file name.
+REM   3. Make sure line endings are CRLF (LF-only breaks cmd parsing).
+REM   4. Keep this file ASCII-only. Chinese prompts and interactive menus
+REM      belong in the Python script, not here.
+
+@echo off
+setlocal
+cd /d "%~dp0"
+
+where python >nul 2>nul
+if errorlevel 1 (
+    echo [ERROR] Python 3 not found. Please install Python 3 and check "Add python.exe to PATH".
+    echo.
+    pause
+    exit /b 1
+)
+
+python "MAIN_SCRIPT.py" %*
+echo.
+pause
